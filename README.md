@@ -4,8 +4,6 @@ Personal homepage of Jonathan, live at https://jonathangj-jpg.github.io. Made fo
 
 Based on the [academicpages](https://github.com/academicpages/academicpages.github.io) template.
 
----
-Add run, edit and deploy instructions to README
 ## Run locally
 
 1. Install Ruby and Bundler.
