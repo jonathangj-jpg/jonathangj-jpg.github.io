@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! im Jonathan, an engineering student interested in reinforcement learning, control systems, machine learning for science and chemistry. This page collects what i study, what i build, and how to reach me.
+Hi! I'm Jonathan, an engineering student interested in reinforcement learning, control systems, machine learning for science and chemistry. This page collects what I study, what I build, and how to reach me.
 
 ## Education
 
